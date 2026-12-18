@@ -1,0 +1,84 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(18, 136, 204);
+}
+.progressbar-container {
+  width: 200px;
+  height: 200px;
+  margin: 100px auto;
+}
+
+.progressbar-container .outer-box {
+  background-color: white;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.progressbar-container .inner-box {
+  background-color: white;
+  font-size: 24px;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+svg {
+  position: absolute;
+}
+
+circle {
+  fill: none;
+  stroke: url(#GradientColor);
+  stroke-width: 20px;
+  stroke-dasharray: 472;
+  stroke-dashoffset: 472;
+
+  animation: loading 2s linear forwards;
+}
+@keyframes loading {
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.barra-fondo {
+  width: 250px;
+  height: 25px;
+  background: rgb(219, 186, 186);
+  border-radius: 15px;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.barra-relleno {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, rgb(228, 218, 255), black);
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  
+
+
+
+  animation: cargarRecta 5s ease-out forwards;
+}
+
+@keyframes cargarRecta {
+  to {
+    width: 70%;
+  }
+
+
+}
+
+

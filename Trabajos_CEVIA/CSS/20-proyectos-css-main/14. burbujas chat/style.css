@@ -1,0 +1,155 @@
+
+
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background: black;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 20px;
+  margin: 0;
+  height: 100vh;
+  box-sizing: border-box;
+
+}
+.chat-container {
+  width: 400px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  height: 100vh;
+  background-color: black;
+  box-sizing: border-box;
+  gap: 10px;
+  padding: 30px;
+}
+
+.lado-blanco{
+  flex: 1;
+  background: white;
+  padding: 30px;
+}
+
+.chat-container .bubble-container {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.chat-container .bubble-container.left {
+  width: 30%;
+  margin-right: auto;
+  
+}
+.chat-container .bubble-container.right {
+  width: 50%;
+  margin-left: auto;
+  align-items: flex-end;
+}
+
+.chat-container
+  .bubble-container.left
+  .bubble:nth-child(1)
+  .bubble-text
+  > div::before {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  border-right: solid 5px #202c33;
+  border-top: solid 5px #202c33;
+  border-left: solid 5px transparent;
+  border-bottom: solid 5px transparent;
+  left: -9px;
+  top: 0;
+}
+.chat-container
+  .bubble-container.right
+  .bubble:nth-child(1)
+  .bubble-text
+  > div::before {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  border-left: solid 5px #005c4b;
+  border-top: solid 5px #005c4b;
+  border-right: solid 5px transparent;
+  border-bottom: solid 5px transparent;
+  right: -8px;
+  top: 0;
+}
+.chat-container .bubble-container .bubble .bubble-text {
+  color: white;
+}
+
+.chat-container .bubble-container.right .bubble .bubble-text > div {
+  position: relative;
+  background-color: #005c4b;
+}
+
+.chat-container .bubble-container.left .bubble .bubble-text > div {
+  position: relative;
+  background-color: #202c33;
+}
+
+.chat-container .bubble-container .bubble .bubble-text > div {
+  padding: 8px;
+  border-radius: 5px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+.chat-container .bubble-container .bubble .bubble-text .bubble-info {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+  padding: 5px 10px;
+  text-align: right;
+  width: 80px;
+}
+
+.bubble-container{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+
+
+}
+.bubble-container img{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-left: -100%;
+}
+
+@keyframes entrar{
+  0%{
+    transform: translateX(-100px);
+    opacity: 0;
+  }
+  100%{
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.chat-container .bubble-container{
+  animation: entrar 0.5s ease-out;
+}
+
+.chat-container .bubble-container .bubble-container.right{
+  animation-name: entrarDerecha;
+}
+@keyframes entrarDerecha{
+  0%{
+    transform: translateX(100px);
+    opacity: 0;
+  }
+  100%{
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
