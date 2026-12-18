@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    grid-template-rows: 65px 1fr;
+    grid-template-areas:
+        "titulo titulo"
+        "barra-lateral contenido";
+    min-height: 100vh;
+}
+
+.titulo {
+    grid-area: titulo;
+    background-color: #0d3b66;
+    color: #ffffff;
+    display: grid;
+    align-items: center;
+    padding: 0 25px;
+}
+
+.titulo h1 {
+    font-size: 20px;
+}
+
+.barra-lateral {
+    grid-area: barra-lateral;
+    background-color: #1b263b;
+    color: #ffffff;
+    padding: 20px 15px;
+}
+
+.logo {
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.menu {
+    display: grid;
+    gap: 10px;
+}
+
+.menu a {
+    display: block;
+    background-color: #323f4b;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.contenido {
+    grid-area: contenido;
+    background-color: #ffffff;
+    padding: 25px 30px;
+}
+
+.contenido > h3 {
+    color: #1b263b;
+    font-size: 19px;
+    margin-bottom: 6px;
+}
+
+.contenido > p {
+    color: #6c757d;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.card {
+    color: #ffffff;
+    padding: 20px 15px;
+    border-radius: 8px;
+    text-align: center;
+    display: grid;
+    gap: 10px;
+}
+
+.card h3 {
+    font-size: 12px;
+}
+
+.card h2 {
+    font-size: 26px;
+}
+
+.azul {
+    background-color: #1565c0;
+}
+
+.verde {
+    background-color: #198754;
+}
+
+.naranja {
+    background-color: #f36805;
+}
+
+.rojo {
+    background-color: #dc2626;
+}
+
+.actividades {
+    background-color: #f1f5f9;
+    padding: 20px 25px;
+    border-radius: 8px;
+}
+
+.actividades h3 {
+    color: #1b263b;
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+.actividades ul {
+    padding-left: 20px;
+    color: #495057;
+    font-size: 13px;
+    display: grid;
+    gap: 10px;
+}

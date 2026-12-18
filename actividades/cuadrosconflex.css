@@ -1,0 +1,26 @@
+* {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr 1fr;
+    gap: 20px;
+   
+}
+.titulo {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+}
+
+.caja {
+    padding: 2em;
+    background: steelblue;
+    color: white;
+    text-align: center;
+    border-radius: 8px ;
+    font-size: 2rem;
+
+}

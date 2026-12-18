@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil de Admisión</title>
+    <link rel="stylesheet" href="perfil_institucional.css">
+</head>
+<body>
+
+    <header class="encabezado">
+    <h1>PORTAL DE ADMISIÓN</h1>
+    <p>Perfil de carreras disponibles</p>
+    <img src="#" alt="Instituto" width="100%">
+
+        <div class="carreras-grid">
+            <div class="card">
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="#" alt="APSTI">
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>APSTI</h3>
+                            <p>Arquitectura de Plataformas y Servicios de Tecnologías de la Información, un programa de estudios de educación superior tecnológica en el Perú que evoluciona de la tradicional carrera de Computación e Informática.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="#" alt="Contabilidad">
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Contabilidad</h3>
+                            <p>Es el sistema y la disciplina que registra, clasifica, resume y analiza las operaciones económicas y financieras de una persona, empresa o entidad para mostrar su situación real y facilitar la toma de decisiones. En términos sencillos, responde a qué entra, qué sale, cuánto se gana, cuánto se debe y qué recursos se tienen</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="contenedor">
+        <section class="perfil-tarjeta">
+            <h2>Perfil del Postulante</h2>
+            <h3>Datos del Postulante</h3>
+            <p class="subtitulo">Resumen de información registrada en el proceso de admisión 2027</p>
+
+            <div class="datos-grid">
+                <div class="dato-item">
+                    <p class="etiqueta">Nombre completo</p>
+                    <p class="valor">Nombre del Postulante</p>
+                </div>
+                <div class="dato-item">
+                    <p class="etiqueta">Código de postulación</p>
+                    <p class="valor">ADM-2026-001</p>
+                </div>
+                <div class="dato-item">
+                    <p class="etiqueta">Carrera o programa</p>
+                    <p class="valor">Programa Académico</p>
+                </div>
+                <div class="dato-item">
+                    <p class="etiqueta">Estado actual</p>
+                    <p class="valor estado">En evaluación</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="formulario-admision">
+            <h3>Formulario de Postulación</h3>
+            <p class="informacion_admi">Completa tus datos para registrar tu postulación</p>
+
+            <form action="#" method="post" class="form-admi">
+                <div class="campo-nombre">
+                    <label for="nombre">Nombres y Apellidos</label>
+                    <input type="text" id="nombre" name="nombre" >
+                </div>
+
+                <div class="campo-dni">
+                    <label for="dni">DNI</label>
+                    <input type="text" id="dni" name="dni" maxlength="8">
+                </div>
+
+                <div class="campo-correo">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" >
+                </div>
+
+                <div class="campo-carrera">
+                    <label for="carrera">Carrera a postular</label>
+                    <select id="carrera" name="carrera" required>
+                        <option value="">Selecciona una carrera...</option>
+                        <option value="apsti">APSTI</option>
+                        <option value="contabilidad">Contabilidad</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-enviar">Registrar Postulación</button>
+            </form>
+        </section>
+
+        <section class="requisitos-tarjeta">
+            <h3>Requisitos y Avance</h3>
+            <ul>
+                <li>Ficha de inscripción registrada</li>
+                <li>Documento de identidad verificado</li>
+                <li>Certificado de estudios adjunto</li>
+                <li>Programación de evaluación pendiente</li>
+            </ul>
+        </section>
+    </main>
+
+</body>
+</html>

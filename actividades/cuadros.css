@@ -1,0 +1,47 @@
+
+.contenedor {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 200px 200px;
+    gap: 20px;
+   
+}
+.titulo {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+}
+
+.caja1 {
+    grid-template-columns: 200px;
+    background:blue ;
+    color: white;
+    grid-template-rows: 200px;
+    gap: 20px;
+    
+
+}
+
+.caja2 {
+    background: rgb(127, 166, 194);
+    color: white;
+    gap: 20px;
+    
+}
+
+.caja3 {
+    background:rgb(114, 112, 108) ;
+    color:white
+}
+
+.caja4 {
+    background: rgb(107, 230, 107);
+    color: white;
+}
+
+.caja5 {
+    background: black;
+    color: white;
+}
+
+

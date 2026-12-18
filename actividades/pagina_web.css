@@ -1,0 +1,42 @@
+* {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.titulo {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: 200px 1fr 200px;
+    grid-template-rows: 200px 200px;
+    gap: 20px;
+}
+
+.caja1 {
+    grid-column: 1 / -1;
+    background: blue;
+    color: white;
+}
+
+.caja2 {
+    background: rgb(127, 166, 194);
+    color: white;
+}
+
+.caja3 {
+    background: rgb(114, 112, 108);
+    color: white;
+}
+
+.caja4 {
+    background: rgb(107, 230, 107);
+    color: white;
+}
+
+.caja5 {
+    grid-column: 1 / -1;
+    background: black;
+    color: white;
+}
