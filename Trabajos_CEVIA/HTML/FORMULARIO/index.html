@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario</title>
+</head>
+<body>
+    <h1>registro usuario</h1>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>informacion personal</legend>
+            <label for="nombre">nombre</label>
+            <input type="text" id="apellido" name="nombre" required><br><br>
+
+            <label for="apellido">apellido:</label>
+            <input type="text" id="apellido" name="apellido" required><br><br>
+
+            <label for="fechanacimiento">fechanacimiento:</label>
+
+            <input type="date" id="fechanacimiento" name="fechanacimiento" required><br><br>
+
+            <legend>genero</legend>
+            <input type="radio" id="masculino" name="genero" values="masculino" required>
+            <label for="masculino">masculino</label>
+
+            <input type="radio" id="femenino" name="genero" value="femenino" >
+            <label for="femenino" >femenino:</label>
+            <input type="radio" id="otro" name="genero" value="otro">
+            <label for="otro">otro</label> <br><br>
+
+        </fieldset>
+        <fieldset>
+            <legend>informacion de contactos</legend>
+            <label for="email" >correo electronico:</label>
+            <input type="email" id="email" name="email"required> <br><br>
+
+            <label for="telefono" >numero de telefono</label>
+            <input type="tel" id="telefono" name="telefono" required> <br><br>
+
+            <label for="direccion">direccion:</label> <br>
+            <textarea  id="direccion" name="direccion" rows="4" cols="50"></textarea> <br> <br>
+
+
+        </fieldset>
+        
+        <fieldset>
+            <legend>informacion de cuenta:</legend>
+            <label for="usuario">nombre de usuario:</label>
+            <input type="text" id="usuario" name="usuario" required> <br><br>
+             <label for="contraseña">contraseña:</label>
+             <input type="password" id="contraseña" name="confirmar contraseña" required> <br><br>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>preferencias</legend>
+            <label for="colorfaborito" >seleccionar un color </label>
+            <select name="colorfaborito" id="colorfaborito">
+            <option value="rojo">rojo</option>
+            <option value="azul">azul</option>
+            <option value="verde">verde</option>
+            <option value="amarrillo">amarrillo</option>
+        </select><br><br>
+        <input type="checkbox" id="aceptarterminos" name="aceptarterminos" required>
+        <label for="aceptarterminos" >aceptar terminos y condiciones</label> <br> <br>
+
+
+        </fieldset>
+        
+        <input type="submit" value="registrarse">
+
+
+
+    </form>
+</body>
+<footer>creado por apsTi-IV</footer>
+</html>

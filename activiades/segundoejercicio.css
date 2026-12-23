@@ -1,0 +1,69 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #334155;
+}
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+}
+
+.cards-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+
+.card {
+    background-color: #ffffff;
+    flex: 1;
+    min-width: 220px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.03);
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 15px;
+    border-left: 5px solid transparent;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #1e293b;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.card-body .valor {
+    font-size: 28px;
+    font-weight: bold;
+    color: #0f172a;
+}
+
+.card-body .descripcion {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.card.azul { border-left-color: #2563eb; }
+.card.verde { border-left-color: #22c55e; }
+.card.naranja { border-left-color: #f97316; }
+.card.rojo { border-left-color: #ef4444; }

@@ -1,0 +1,84 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #0d4b2e;
+}
+
+.slider-container {
+  width: 500px;
+  margin: 0 auto;
+}
+
+.slider-container .slider-viewport {
+  width: 500px;
+  border-radius: 10px;
+  display: flex;
+  text-align: center;
+
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+.slider-container .slide {
+  min-width: 500px;
+  height: 400px;
+  scroll-snap-align: start;
+  border-radius: 10px;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 60px;
+}
+
+.slider-container .slide:nth-child(1) {
+  background-image: url(0.jpeg);
+}
+.slider-container .slide:nth-child(2) {
+  background-color: aqua;
+}
+.slider-container .slide:nth-child(3) {
+  background-image: url(0.jpeg);
+  
+}
+.slider-container .slide:nth-child(4) {
+  background-image: url(ima.jpg);
+}
+.slider-container .slide:nth-child(5) {
+  background-image: url(6.jpg);
+}
+.slider-container .slide:nth-child(6) {
+  background-image: url(7.jpeg);
+}
+.slider-container .slide:nth-child(7) {
+  background-image: url(10.jpg);
+}
+.slider-container .slide:nth-child(8) {
+  background-image: url(10.jpg);
+}
+.slider-container .slide:nth-child(9) {
+  background-image: url(ima.jpg);
+}
+.slider-container .links {
+  padding: 10px 0;
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+.slider-container .links a {
+  width: 40px;
+  height: 40px;
+  background-color: #2e2e2e;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-decoration: none;
+}
+.slider-container .links a:hover {
+  background-color: #085f3e;
+}

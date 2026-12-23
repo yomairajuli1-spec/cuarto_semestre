@@ -1,0 +1,107 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(197, 24, 131);
+}
+
+.personas-container {
+  display: flex;
+  flex-direction: column-reverse;
+  position: fixed;
+  right: 20px;
+  top: 20px;
+  gap: 10px;
+  
+
+}
+
+
+
+
+
+
+
+.personas-container .persona {
+  position: relative;
+  margin-right: -5px;
+  display: inline-flex;
+  flex-direction: column;
+}
+.personas-container .persona img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: solid 2px white;
+
+  transition: transform 0.3s ease-in-out;
+}
+
+.personas-container .persona .name {
+  position: absolute;
+  background-color: black;
+  border-radius: 5px;
+  color: white;
+  display: none;
+  min-width: 100px;
+  width: 150px;
+  top: 50%px;
+  left: auto;
+  right: 60px;
+  transform: translateY(-50%);
+  padding: 10px 15px;
+}
+
+.personas-container .persona .name .text {
+  display: inline-block;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  margin: 0 auto;
+  width: 150px;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.personas-container .persona .name::before {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  left: 400%;
+  bottom: -20px;
+  border-top: solid 10px black;
+  border-left: solid 10px transparent;
+  border-right: solid 10px transparent;
+  border-bottom: solid 10px transparent;
+}
+.personas-container .persona:hover .name {
+  display: inline-block;
+}
+
+@keyframes entrada{
+  from{
+    transform: translateX(100px);
+    opacity: 0;
+  }
+  to{
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.persona{
+  animation: entrada 0.5s ease-out forwards;
+}
+
+@keyframes entrarRotando{
+  from{
+    transform: rotate(-360deg) scale(0);
+    opacity: 0;
+  }
+  to{
+    transform: rotate(0deg) scale(1);
+    opacity: 1;
+  }
+}
+.waza {
+  animation: entrarRotando 0.8s ease-out forwards;
+}
