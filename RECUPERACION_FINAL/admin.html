@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrador | Eventos Juli</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="encabezado">
+        <a class="marca" href="index.html">
+            <span class="marca-logo">J</span>
+            <span>
+                <strong>EVENTOS JULI</strong>
+                <small>Panel de administración</small>
+            </span>
+        </a>
+        <a class="boton boton-claro" href="index.html">Volver al portal</a>
+    </header>
+
+    <main class="contenedor admin-pagina">
+        <div class="cabecera-admin">
+            <div>
+                <p class="sobretitulo">GESTIÓN DEL PORTAL</p>
+                <h1>Modo administrador</h1>
+                <p>Registra y administra los eventos que se muestran en el portal.</p>
+                </div>
+        </div>
+
+        <div class="resumen-admin">
+            <div class="tarjeta">
+                <span>Eventos registrados</span>
+                <strong id="totalEventos">0</strong>
+            </div>
+            <div class="tarjeta">
+                <span>Eventos publicados</span>
+                <strong id="totalPublicados">0</strong>
+            </div>
+        </div>
+
+        <div class="admin-columnas">
+            <section class="tarjeta">
+                <h2 id="tituloFormulario">Registrar evento</h2>
+                <form id="formEvento" class="formulario">
+                    <input type="hidden" id="idEvento">
+                    <label for="nombreEvento">Nombre del evento</label>
+                    <input id="nombreEvento" required minlength="3">
+                    <label for="categoriaEvento">Categoría</label>
+                        <select id="categoriaEvento">
+                            <option>Cultural</option>
+                            <option>Folklórico</option>
+                            <option>Religioso</option>
+                            <option>Turístico</option>
+                            <option>Deportivo</option>
+                            <option>Social</option>
+                        </select>
+
+                    <label for="fechaEvento">Fecha</label>
+                    <input id="fechaEvento" type="date" required>
+                    <label for="horaEvento">Hora</label>
+                    <input id="horaEvento" type="time">
+                    <label for="lugarEvento">Lugar</label>
+                    <input id="lugarEvento" required>
+                    <label for="descripcionEvento">Descripción</label>
+                    <textarea id="descripcionEvento" rows="4">
+
+                    </textarea>
+                    <label for="estadoEvento">Estado</label>
+
+                    <select id="estadoEvento">
+                        <option>Publicado</option>
+                        <option>Borrador</option>
+                    </select>
+                        <div class="acciones">
+                            <button class="boton boton-azul" type="submit" id="botonGuardar">Guardar evento</button>
+                            <button class="boton boton-claro" type="button" id="botonLimpiar">Limpiar</button>
+                        </div>
+                </form>
+            </section>
+
+            <section class="tarjeta">
+                <div class="titulo-tabla">
+                    <h2>Lista de eventos</h2>
+                    <input id="buscarEvento" type="search" placeholder="Buscar por nombre">
+                </div>
+
+                <div class="tabla-scroll">
+                    <table>
+                        <thead><tr><th>Evento</th><th>Fecha</th><th>Estado</th><th>Acciones</th></tr></thead>
+                        <tbody id="tablaEventos"></tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+
+        <p class="nota-demo">Nota académica: esta versión guarda la información en el almacenamiento local del navegador. No es un sistema de cuentas seguro ni sincroniza datos entre diferentes dispositivos.</p>
+    </main>
+    <footer class="pie">
+        <strong>EVENTOS JULI</strong>
+        <p>Panel de demostración para FDW</p>
+    </footer>
+
+    <script src="js/datos.js"></script>
+    <script src="js/admin.js"></script>
+
+</body>
+</html>

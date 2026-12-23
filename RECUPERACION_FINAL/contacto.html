@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Eventos Juli</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="encabezado">
+        <a class="marca" href="index.html">
+            <span class="marca-logo">J</span>
+            <span>
+                <strong>EVENTOS JULI</strong>
+                <small>Pequeña Roma de América</small>
+            </span>
+        </a>
+
+        <button class="menu-boton" id="menuBoton">Menú</button>
+
+        <nav class="navegacion" id="navegacion">
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="turismo.html">Turismo</a>
+            <a href="galeria.html">Galería</a>
+            <a class="activo" href="contacto.html">Contacto</a>
+            <a class="nav-admin" href="admin.html">Administrador</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cabecera-pagina">
+            <p class="sobretitulo">ESTAMOS PARA ESCUCHARTE</p>
+            <h1>Contáctanos</h1>
+            <p>Envíanos tus consultas o información sobre actividades de Juli.</p>
+        </section>
+
+        <section class="contenedor contenido-dos seccion">
+            <div>
+                <h2>Envíanos un mensaje</h2>
+                <form id="formContacto" class="formulario">
+                    <label for="nombreContacto">Nombre completo</label>
+                    <input id="nombreContacto" name="nombre" required minlength="3" placeholder="Escribe tu nombre">
+                    <label for="correoContacto">Correo electrónico</label>
+                    <input id="correoContacto" name="correo" type="email" required placeholder="ejemplo@correo.com">
+                    <label for="asuntoContacto">Asunto</label>
+
+                    <select id="asuntoContacto" required>
+                        <option value="">Selecciona un asunto</option>
+                        <option>Consulta sobre eventos</option>
+                        <option>Información turística</option>
+                        <option>Difusión de actividad</option>
+                        <option>Otro</option>
+                    </select>
+
+                    <label for="mensajeContacto">Mensaje</label>
+
+                    <textarea id="mensajeContacto" rows="5" required minlength="10" placeholder="Escribe tu mensaje"></textarea>
+
+                    <button class="boton boton-azul" type="submit">Enviar mensaje</button>
+                    <p id="respuestaContacto" class="mensaje-formulario" aria-live="polite"></p>
+
+                </form>
+            </div>
+            
+            <aside class="tarjeta datos-contacto">
+                <h2>Información del portal</h2>
+                <p><strong>Localidad:</strong> Juli, provincia de Chucuito, Puno.</p>
+                <p><strong>Portal:</strong> Eventos culturales y turísticos de Juli.</p>
+                <p>Estudiantes de APSTI 4-SEMESTRE FDW</p>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <strong>EVENTOS JULI</strong>
+        <p>Proyecto académico · Fundamentos de Desarrollo Web</p>
+    </footer>
+
+    <script src="js/principal.js"></script>
+
+</body>
+</html>

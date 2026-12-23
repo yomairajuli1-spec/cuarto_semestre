@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portal de eventos culturales y turísticos de Juli.">
+    <title>Eventos Juli | Inicio</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="encabezado">
+        <a class="marca" href="index.html">
+            <span class="marca-logo">J</span>
+            <span>
+                <strong>EVENTOS JULI</strong>
+                <small>Pequeña Roma de América</small>
+            </span>
+        </a>
+        
+        <button class="menu-boton" id="menuBoton" aria-label="Abrir menú">Menú</button>
+
+        <nav class="navegacion" id="navegacion">
+            <a class="activo" href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="turismo.html">Turismo</a>
+            <a href="galeria.html">Galería</a>
+            <a href="contacto.html">Contacto</a>
+            <a class="nav-admin" href="admin.html">Administrador</a>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="hero">
+            <div class="hero-contenido">
+                <p class="sobretitulo">CULTURA · TRADICIÓN · TURISMO</p>
+                <h1>Juli: una ciudad llena de <span>historia y tradición</span></h1>
+                <p>Descubre las festividades, expresiones culturales y atractivos turísticos de nuestra querida ciudad.</p>
+                <a class="boton boton-dorado" href="eventos.html">Explorar eventos</a>
+            </div>
+            <div class="imagen-placeholder">
+                <img src="imagenes/juli.jpg" alt="JULI">
+            </div>
+        </section>
+
+        <section class="contenedor seccion">
+            <div class="encabezado-seccion">
+                <div>
+                    <p class="sobretitulo">AGENDA CULTURAL</p>
+                    <h2>Eventos destacados</h2>
+                </div>
+                <a href="eventos.html" class="enlace">Ver todos los eventos</a>
+            </div>
+            <div class="rejilla tarjetas" id="eventosInicio"></div>
+        </section>
+
+        <section class="franja">
+            <div>
+                <p class="sobretitulo">DESCUBRE JULI</p>
+                <h2>Tradición que nos identifica, lugares que nos inspiran.</h2>
+                <p>Conoce parte de nuestro patrimonio y riqueza cultural.</p>
+            </div>
+
+            <a href="turismo.html" class="boton boton-claro">Conocer lugares turísticos</a>
+        </section>
+
+    </main>
+
+    <footer class="pie">
+        <div>
+            <strong>EVENTOS JULI</strong>
+            <p>Portal de eventos culturales y turísticos de Juli.</p>
+        </div>
+        <p>Proyecto académico · Fundamentos de Desarrollo Web</p>
+    </footer>
+
+    <script src="js/datos.js"></script>
+    <script src="js/principal.js"></script>
+</body>
+</html>

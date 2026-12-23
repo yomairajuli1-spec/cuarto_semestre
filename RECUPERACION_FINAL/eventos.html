@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos | Eventos Juli</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="encabezado">
+        <a class="marca" href="index.html">
+            <span class="marca-logo">J</span>
+            <span>
+                <strong>EVENTOS JULI</strong>
+                <small>Pequeña Roma de América</small>
+            </span>
+        </a>
+
+        <button class="menu-boton" id="menuBoton">Menú</button>
+        <nav class="navegacion" id="navegacion">
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a class="activo" href="eventos.html">Eventos</a>
+            <a href="turismo.html">Turismo</a>
+            <a href="galeria.html">Galería</a>
+            <a href="contacto.html">Contacto</a>
+            <a class="nav-admin" href="admin.html">Administrador</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cabecera-pagina">
+            <p class="sobretitulo">AGENDA LOCAL</p>
+            <h1>Eventos culturales y turísticos</h1>
+            <p>Consulta las actividades publicadas para conocer qué sucede en Juli.</p>
+        </section>
+
+        <section class="contenedor seccion">
+            <div class="barra-filtros">
+                <label for="filtroCategoria">Filtrar por categoría</label>
+                <select id="filtroCategoria">
+                    <option value="Todos">Todas las categorías</option>
+                    <option>Cultural</option><option>Folklórico</option>
+                    <option>Religioso</option><option>Turístico</option>
+                    <option>Deportivo</option><option>Social</option>
+                </select>
+            </div>
+
+            <div id="listaEventos" class="rejilla tarjetas"></div>
+        </section>
+
+        <section class="contenedor aviso">
+            <h2>¿Organizas una actividad?</h2>
+            <p>Comunícate con nosotros para solicitar información sobre la difusión de tu evento.</p>
+            <a href="contacto.html" class="boton boton-azul">Ir a contacto</a>
+        </section>
+
+    </main>
+
+    <footer class="pie">
+        <strong>EVENTOS JULI</strong>
+        <p>Proyecto académico · Fundamentos de Desarrollo Web</p>
+    </footer>
+
+    <script src="js/datos.js"></script>
+    <script src="js/principal.js"></script>
+
+</body>
+</html>
